@@ -1,4 +1,4 @@
-# Algeria PDPL (Law 18-07): Agent Skill
+# Algeria Law 18-07: Agent Skill
 
 An agent skill for **Algeria's Law No. 18-07 of 10 June 2018** on the protection of natural persons in the processing of personal data (JORA n°34), **as amended by Law No. 25-11 of 24 July 2025** (JORA n°48).
 
@@ -51,18 +51,18 @@ This skill turns an AI agent into an expert advisor and project auditor for Alge
 
 The skill is plain Markdown in the open `SKILL.md` format. It is shipped two ways:
 
-- `dz-pdpl/`: the source folder (`SKILL.md` plus `references/`)
-- `dz-pdpl.skill`: the same folder packaged as a `.skill` archive
+- `dz-law-18-07/`: the source folder (`SKILL.md` plus `references/`)
+- `dz-law-18-07.skill`: the same folder packaged as a `.skill` archive
 
-| Agent                                       | Install                                                                                                                                                                             |
-| ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Claude (desktop app)                        | Settings, Skills, Add Skill, upload `dz-pdpl.skill`                                                                                                                                 |
-| Claude Code                                 | Copy `dz-pdpl/` to `~/.claude/skills/` (all projects) or `.claude/skills/` (one project)                                                                                            |
-| Codex CLI                                   | Copy `dz-pdpl/` to `~/.codex/skills/` or `.agents/skills/`                                                                                                                          |
-| Gemini CLI                                  | Copy `dz-pdpl/` to `~/.gemini/skills/` or `.gemini/skills/`                                                                                                                         |
-| Other agents (Cursor, Windsurf, Cline, ...) | Use the tool's skills folder if it has one. Otherwise add this line to `AGENTS.md` or the tool's rules file: `For Algerian data protection work, read and follow dz-pdpl/SKILL.md.` |
+| Agent                                       | Install                                                                                                                                                                                  |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Claude (desktop app)                        | Settings, Skills, Add Skill, upload `dz-law-18-07.skill`                                                                                                                                 |
+| Claude Code                                 | Copy `dz-law-18-07/` to `~/.claude/skills/` (all projects) or `.claude/skills/` (one project)                                                                                            |
+| Codex CLI                                   | Copy `dz-law-18-07/` to `~/.codex/skills/` or `.agents/skills/`                                                                                                                          |
+| Gemini CLI                                  | Copy `dz-law-18-07/` to `~/.gemini/skills/` or `.gemini/skills/`                                                                                                                         |
+| Other agents (Cursor, Windsurf, Cline, ...) | Use the tool's skills folder if it has one. Otherwise add this line to `AGENTS.md` or the tool's rules file: `For Algerian data protection work, read and follow dz-law-18-07/SKILL.md.` |
 
-Skills folder locations change between tool versions. Check your agent's documentation if the skill is not picked up. Any agent can also be told: "Read `dz-pdpl/SKILL.md` and follow it."
+Skills folder locations change between tool versions. Check your agent's documentation if the skill is not picked up. Any agent can also be told: "Read `dz-law-18-07/SKILL.md` and follow it."
 
 ### Example prompts
 
@@ -87,7 +87,7 @@ Skills folder locations change between tool versions. Check your agent's documen
 
 | Property             | Value                                                                                                                              |
 | -------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| **Skill identifier** | `dz-pdpl`                                                                                                                          |
+| **Skill identifier** | `dz-law-18-07`                                                                                                                     |
 | **Law covered**      | Loi n° 18-07 du 10 juin 2018 (76 articles, 7 titles), as amended by Loi n° 25-11 du 24 juillet 2025                                |
 | **Source text**      | JORA n°34 (10 June 2018) and JORA n°48 (24 July 2025); both PDFs are in this repository                                            |
 | **Reference files**  | `references/articles-overview.md`, `references/audit-checklist.md`, `references/report-template.md`, `references/website-audit.md` |

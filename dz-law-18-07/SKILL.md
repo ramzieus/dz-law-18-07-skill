@@ -1,5 +1,5 @@
 ---
-name: dz-pdpl
+name: dz-law-18-07
 description: "Expert Algerian personal data protection compliance advisor and project auditor for Law No. 18-07 of 10 June 2018 on the protection of natural persons in the processing of personal data (Loi 18-07, JORA n°34), as amended by Law No. 25-11 of 24 July 2025 (JORA n°48). Use this skill to audit a software project (from its code) or a public website (from outside: trackers, cookies, consent, privacy policy) for Algerian data protection compliance, walk through its features and data flows, propose fixes and apply them one by one; and for declaration and authorization dossiers to the national authority (ANPDP), consent and privacy notices, data subject rights requests, breach notification, direct marketing rules, processor contracts, data protection officer (DPO), processing register and logs, and cross-border transfers out of Algeria. Trigger whenever a user mentions Loi 18-07, law 18-07, Loi 25-11, law 25-11, ANPDP, Algerian data protection or privacy, donnees a caractere personnel Algerie, or asks for a privacy or personal-data audit for a project operating in or serving Algeria."
 ---
 
