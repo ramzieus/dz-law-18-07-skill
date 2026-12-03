@@ -103,6 +103,14 @@ Skills folder locations change between tool versions. Check your agent's documen
 
 ---
 
+## License
+
+The skill, checklists, README and other original files are released under the [MIT License](LICENSE).
+
+The two PDFs in this repository (`Loi_n_18-07.pdf` and `Loi_n_25-11.pdf`) are official texts published in the Journal Officiel de la République Algérienne. They are included for reference only and are not covered by the MIT License. For the authoritative versions, use the official Journal Officiel.
+
+---
+
 ## Disclaimer
 
 This skill provides general compliance information, not legal advice. Verify current requirements against official sources and consult a qualified lawyer or the national authority for decisions.
