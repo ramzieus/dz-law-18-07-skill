@@ -4,6 +4,40 @@ An agent skill for **Algeria's Law No. 18-07 of 10 June 2018** on the protection
 
 ---
 
+## Quick Install
+
+### Universal (skills.sh CLI)
+
+Install into any AI coding assistant that supports agent skills (Claude Code, Cursor, Copilot, Windsurf, Codex, Gemini CLI and others) with the standard `skills` CLI:
+
+```bash
+# Install to your current project
+npx skills add ramzieus/dz-law-18-07-skill
+
+# Or install globally across all projects on your machine
+npx skills add ramzieus/dz-law-18-07-skill -g
+```
+
+### Manual installation (git clone)
+
+The skill lives in the `dz-law-18-07/` folder of this repository. Clone the repo, then copy that folder into your agent's skills directory:
+
+```bash
+git clone https://github.com/ramzieus/dz-law-18-07-skill.git
+
+# Project-level install (Claude Code shown; use .agents/skills for Codex and other agents)
+mkdir -p .claude/skills
+cp -r dz-law-18-07-skill/dz-law-18-07 .claude/skills/
+
+# Or global install, shared by all agents that read ~/.agents/skills
+mkdir -p ~/.agents/skills
+cp -r dz-law-18-07-skill/dz-law-18-07 ~/.agents/skills/
+```
+
+Then ask your agent: _"Audit this project for Law 18-07."_
+
+---
+
 ## 1. What Does the Skill Do?
 
 This skill turns an AI agent into an expert advisor and project auditor for Algerian personal data protection. It covers:
